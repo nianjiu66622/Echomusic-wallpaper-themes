@@ -1,0 +1,17 @@
+{
+  "id": "wallpaper-themes",
+  "name": "动态壁纸主题包",
+  "version": "1.1.0",
+  "description": "6 款动态壁纸主题（极光/星空/霓虹/海浪/樱花/光晕）+ 自定义壁纸（本地图片/视频或链接下载）。深浅双模式，强度/速度/遮罩可调。",
+  "author": "Lee",
+  "icon": "icon.svg",
+  "main": "index.js",
+  "capabilities": {
+    "theme": true,
+    "localFiles": true,
+    "downloads": true
+  },
+  "requires": {
+    "echoMusicVersion": ">=2.3.2-beta.10"
+  }
+}

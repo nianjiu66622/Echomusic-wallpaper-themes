@@ -1,0 +1,13 @@
+{
+  "name": "Lee 的 EchoMusic 插件源",
+  "homepage": "https://github.com/nianjiu66622/wallpaper-themes",
+  "plugins": [
+    {
+      "id": "wallpaper-themes",
+      "path": "",
+      "repo": "https://github.com/nianjiu66622/wallpaper-themes",
+      "homepage": "https://github.com/nianjiu66622/wallpaper-themes",
+      "tags": ["theme", "wallpaper", "dynamic"]
+    }
+  ]
+}
