@@ -25,7 +25,7 @@
 
 **方式一：插件源（推荐）**
 在 EchoMusic「设置 → 插件」中添加插件源：
-`https://github.com/nianjiu66622/wallpaper-themes`
+`https://github.com/nianjiu66622/Echomusic-wallpaper-themes`
 刷新后安装「动态壁纸主题包」并启用，然后到主题中心选一款。
 
 **方式二：手动**
